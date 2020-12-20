@@ -7,6 +7,12 @@ Our first adventure is to get two hardware modems to chat.
 
 PC terminal program : serial port : hardware modem : radio : antenna
 
+== Next Steps ==
+Dire Wolf via radio to Dire Wolf
+
+== The End Goal ==
+A Raspberry Pi Yocto image for rapid deployment. 
+
 == Reference Drawing == 
 
 ![image](https://user-images.githubusercontent.com/27784602/102697427-51ce3f80-41fb-11eb-86e7-f49d2528f943.png)
