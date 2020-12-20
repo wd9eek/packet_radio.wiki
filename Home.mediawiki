@@ -3,7 +3,7 @@ Welcome to the WD9EEK Amateur Radio Packet Radio wiki!
 Ride along with Ken, KD9NSQ, and me as we explore this fascinating facet of Amateur Radio.
 
 == End Goal ==
-A packet radio appliance based on the Raspberry Pi computer, Dire Wolf software "soundcard", and a custom Pi Hat radio interface.
+A packet radio appliance based on the Raspberry Pi computer, Dire Wolf software "soundcard", and a custom Pi HAT radio interface.
 
 == First Things First ==
 Our first adventure is to get two Terminal Node Controllers (TNCs) to chat via radio.
@@ -12,10 +12,10 @@ Our first adventure is to get two Terminal Node Controllers (TNCs) to chat via r
 Replace the TNCs with Raspberry Pi computers running Dire Wolf and interfaced to radios via a USB soundcard.
 
 == Custom Audio Interface ==
-Replace the USB soundcard with a custom Raspberry Pi hat radio interface.
+Replace the USB soundcard with a custom Raspberry Pi HAT radio interface.
 
 == Packet Radio Appliance ==
-Move from Raspberian to a Yocto image to provide for plug-n-play setup.
+Move from Raspberian to a Yocto image to provide plug-n-play setup.
 
 == Reference Drawing == 
 
