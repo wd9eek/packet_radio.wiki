@@ -5,7 +5,7 @@ Ride along with Ken, KD9NSQ, and me as we explore this fascinating facet of Amat
 == First Things First ==
 Our first adventure is to get two hardware modems to chat.
 
-PC terminal program <-> serial port <-> hardware modem <-> radio <-> antenna
+PC terminal program : serial port : hardware modem : radio : antenna
 
 == Reference Drawing == 
 
