@@ -8,6 +8,11 @@ A packet radio appliance based on the Raspberry Pi computer, [https://github.com
 == First Things First ==
 Our first adventure is to get two Terminal Node Controllers (TNCs) to chat via radio.
 
+=== KPC-3 Plus ===
+Notes for the Kantronics PacketCommunicator 3 Plus.
+
+AX.25 Level 2 Version 2 Packet protocol as adopted by the ARRL.
+
 == Next Steps ==
 Replace the TNCs with Raspberry Pi computers running Dire Wolf and interfaced to radios via a USB soundcard.
 
