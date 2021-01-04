@@ -19,7 +19,7 @@ KISS implements TCP/IP functionality for Amateur Radio.
 Serial port AUTOBAUD - "*" character - ABAUD parameter.
 Lithium battery to maintain parameters.
 For fixed level audio, set CD parameter to SOFTWARE.
-NEWUSER mode v.s. TERMINAL mode.
+INTFACE may be NEWUSER, TERMINAL, or more.
 
 
 
