@@ -9,9 +9,20 @@ A packet radio appliance based on the Raspberry Pi computer, [https://github.com
 Our first adventure is to get two Terminal Node Controllers (TNCs) to chat via radio.
 
 === KPC-3 Plus ===
-Notes for the Kantronics PacketCommunicator 3 Plus.
+Notes for the Kantronics PacketCommunicator 3 Plus and the AX.25 protocol.
 
 AX.25 Level 2 Version 2 Packet protocol as adopted by the ARRL.
+2.1 mm DC power connector - center positive.
+May use TCP/IP "on top" of AX.25.
+There are connected and unconnected packets.
+KISS implements TCP/IP functionality for Amateur Radio.
+Serial port AUTOBAUD - "*" character - ABAUD parameter.
+Lithium battery to maintain parameters.
+For fixed level audio, set CD parameter to SOFTWARE.
+NEWUSER mode v.s. TERMINAL mode.
+
+
+
 
 == Next Steps ==
 Replace the TNCs with Raspberry Pi computers running Dire Wolf and interfaced to radios via a USB soundcard.
