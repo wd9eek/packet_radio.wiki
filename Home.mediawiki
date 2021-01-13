@@ -31,20 +31,20 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 | 1
 | AFSK Out
 |
-|
-|
+| Data In
+| 1
 |-
 | 2
 | XCD
 |
-|
-|
+| SQ
+| 6
 |-
 | 3
 | Push-To-Talk
 |
-|
-|
+| PTTP
+| 3
 |-
 | 4
 | Speaker
@@ -55,14 +55,14 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 | 5
 | Audio In
 |
-|
-|
+| AF Out
+| 5
 |-
 | 6
 | GND / Shield
 |
-|
-|
+| GND2
+| 2
 |-
 | 7
 | NC
