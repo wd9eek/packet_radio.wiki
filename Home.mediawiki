@@ -48,7 +48,7 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 |-
 | 4
 | Speaker
-| ORG
+|
 |
 |
 |-
