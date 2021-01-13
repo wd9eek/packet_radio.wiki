@@ -29,55 +29,55 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 | Mini-DIN-6
 |-
 | 1
-|
+| AFSK Out
 |
 |
 |
 |-
 | 2
-|
+| XCD
 |
 |
 |
 |-
 | 3
-|
+| Push-To-Talk
 |
 |
 |
 |-
 | 4
-|
+| Speaker
 |
 |
 |
 |-
 | 5
-|
+| Audio In
 |
 |
 |
 |-
 | 6
-|
+| GND / Shield
 |
 |
 |
 |-
 | 7
-|
+| NC
 |
 |
 |
 |-
 | 8
-|
+| GND
 |
 |
 |
 |-
 | 9
-|
+| GND
 |
 |
 |
