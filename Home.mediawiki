@@ -21,8 +21,67 @@ Lithium battery to maintain parameters.
 For fixed level audio, set CD parameter to SOFTWARE.
 INTFACE may be NEWUSER, TERMINAL, or more.
 
-
-
+{|
+| DB-9
+| KPC3 / KPC3P
+| Color
+| IC-207
+| Mini-DIN-6
+|-
+| 1
+|
+|
+|
+|
+|-
+| 2
+|
+|
+|
+|
+|-
+| 3
+|
+|
+|
+|
+|-
+| 4
+|
+|
+|
+|
+|-
+| 5
+|
+|
+|
+|
+|-
+| 6
+|
+|
+|
+|
+|-
+| 7
+|
+|
+|
+|
+|-
+| 8
+|
+|
+|
+|
+|-
+| 9
+|
+|
+|
+|
+|}
 
 == Next Steps ==
 Replace the TNCs with Raspberry Pi computers running Dire Wolf and interfaced to radios via a USB soundcard.
