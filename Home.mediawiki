@@ -30,37 +30,37 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 |-
 | 1
 | AFSK Out
-|
+| RED
 | Data In
 | 1
 |-
 | 2
 | XCD
-|
+| BRN
 | SQ
 | 6
 |-
 | 3
 | Push-To-Talk
-|
+| YEL
 | PTTP
 | 3
 |-
 | 4
 | Speaker
-|
+| ORG
 |
 |
 |-
 | 5
 | Audio In
-|
+| BLK
 | AF Out
 | 5
 |-
 | 6
 | GND / Shield
-|
+| GNN
 | GND
 | 2
 |-
