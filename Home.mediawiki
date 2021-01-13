@@ -36,7 +36,7 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 |-
 | 2
 | XCD
-| BRN
+| GRN
 | SQ
 | 6
 |-
@@ -60,7 +60,7 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 |-
 | 6
 | GND / Shield
-| GRN
+| BRN
 | GND
 | 2
 |-
