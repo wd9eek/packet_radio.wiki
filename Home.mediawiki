@@ -61,7 +61,7 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 | 6
 | GND / Shield
 |
-| GND2
+| GND
 | 2
 |-
 | 7
