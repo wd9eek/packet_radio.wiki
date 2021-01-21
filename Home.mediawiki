@@ -30,19 +30,19 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 |-
 | 1
 | AFSK Out
-| RED
+| BRN
 | Data In
 | 1
 |-
 | 2
 | XCD
-| GRN
+| BLK
 | SQ
 | 6
 |-
 | 3
 | Push-To-Talk
-| YEL
+| ORG
 | PTTP
 | 3
 |-
@@ -54,13 +54,13 @@ INTFACE may be NEWUSER, TERMINAL, or more.
 |-
 | 5
 | Audio In
-| BLK
+| GRN
 | AF Out
 | 5
 |-
 | 6
 | GND / Shield
-| BRN
+| RED
 | GND
 | 2
 |-
